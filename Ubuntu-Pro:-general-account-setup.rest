@@ -1,6 +1,5 @@
-==================================
-Ubuntu Pro: general account setup
-==================================
+Introduction:
+=============
 
 Audience: direct data centre customers who have purchased a yearly subscription to Ubuntu Pro from Canonical or through a reseller, or public cloud customers who have purchased a yearly subscription (non-metered) to Ubuntu Pro. If you are consuming Ubuntu Pro on a metered plan directly from AWS or Azure, please head over to our onboarding pages for those services:
 
