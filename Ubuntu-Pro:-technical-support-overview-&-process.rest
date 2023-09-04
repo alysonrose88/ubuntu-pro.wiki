@@ -1,0 +1,121 @@
+Inclusions
+==========
+
+Depending on your requirements, your Ubuntu Pro subscription is available in two different tiers, and each tier has three different support levels.
+
+We first have Ubuntu Pro (Infra Only) subscriptions - this tier includes support for packages in the Ubuntu Main repository, which is around 2.500 packages per Ubuntu LTS release. Ubuntu Pro (Infra Only) also includes support for Kubernetes, OpenStack, Ceph, MAAS, LXD.
+
+Next, we have full Pro, known simply as Ubuntu Pro. If you have phone and ticket support in a full Ubuntu Pro subscription, this tier includes support for packages both in the Ubuntu Main and in the Ubuntu Universe repositories - that’s around 25,000 packages per Ubuntu LTS release.
+
+Both tiers of Ubuntu Pro - either Infra Only or full Pro - also include support for up to 192TB of Ceph or Swift raw storage per covered machine, and they include access to the Canonical Knowledge Base.
+
+Finally, both tiers of Ubuntu Pro are available with three different levels of support: self-service (i.e. no support), Weekday support or 24/7 support. This module is for customers with either Wekkday or 24/7 support.
+
+Support Case Lifecycle
+======================
+
+Whatever tier of Ubuntu Pro you have - Weekday or 24/7 - the support case lifecycle looks like this:
+
+First of all, you of course experience a problem on an Ubuntu system which is covered under your support contract. Depending on exactly what the issue is, you may do some troubleshooting on your own.
+
+Once you have confirmed that you need assistance from Canonical, you sign in to the `Support Portal <portal.support.canonical.com>`_ and search the Knowledge Base - it may be that you have run into an issue which has affected several customers in the past, in which case the Support Team might have already published an article explaining the cause and providing a workaround or solution.
+
+If you cannot find a solution in the Knowledge Base, click on the Contact Us button and fill out the ticket form to open a support case. More on this later.
+
+Your case will then be triaged and actioned with the severity level appropriately set - this means that we may reduce or increase the severity level of your ticket according to the severity level definitions - more on this later.
+
+Next, your case is assigned to a Technical Support Engineer, for most customers, or possibly to a Technical Account Manager or a Dedicated Support Engineer if you have purchased this support add-on.
+
+Whoever is handling your case, that engineer will work with you to diagnose and resolve the problem. During this process we work with logs and reports from your Ubuntu systems, we try to reproduce issues in our lab environments, and we may have a screenshare session with you to see what is happening on your systems in real time.
+
+Sometimes, the engineer working on your case may need to involve another team at Canonical - this is known as an escalation. You will be informed if this happens.
+
+Once we believe we have solved your case, we will ask your permission to close it. After you provide your permission, we will then close your case, or we will close it after 2 weeks of no response.
+
+Finally, the closing of a case triggers a satisfaction survey to be automatically sent to the person on your side who opened the case. Responses to these surveys are reviewed by the Customer Success Team and Support Management Team and we regularly undertake process, product, or documentation improvements in response, so if you have something to share, it is definitely worthwhile!
+
+Support scope
+=============
+
+Canonical provides open source software support for the full stack. Customers can choose between two support offerings – Ubuntu Pro Infra Only and full Ubuntu Pro support.
+
+Whichever coverage you have chosen for your support contract, you are entitled to break-fix support on the Ubuntu systems covered under your support contract, plus the following:
+
+For customers with Ubuntu Pro + Infra Only Support:  support for packages in the Ubuntu Main repository - around 2,500 packages per Ubuntu LTS release - plus bug-fix and operational support for Kubernetes,  OpenStack, KVM, MAAS, LXD, and Ceph.
+
+For customers with full Ubuntu Pro Support: support for packages in the Ubuntu Main and the Ubuntu Universe repository - totalling around 25,000 packages per Ubuntu LTS release! - plus bug-fix and operational support for Kubernetes, OpenStack, KVM, MAAS, LXD, and Ceph, and for open source database, LMA and cloud-native apps.
+
+Severity Levels and Response Times
+==================================
+
+Finally, what are the severity levels and how do they relate to the response times you can expect from the Canonical Support Team?
+
+There are four severity levels, with level 4 being the least urgent and level 1 being the most urgent. The severity levels are used by our Support Team both to understand the impact an issue is having on you, the customer, as well as to properly allocate resources to the most critical issues.
+
+The criteria for each severity level are as follows:
+
+**Severity level 1** cases are, as mentioned, the most urgent case that you can open with the Canonical Support Team. This level is reserved for issues where a core functionality of a critical service is down - i.e. something along the lines of a system failure in a production environment. For customers with Weekday support, you can expect an initial response within 4 hours excluding holidays and weekends. For customers with 24/7 support, you can expect an initial response within 1 hour.
+
+For all customers, level 1 cases will be worked on continuously by our Support Team according to the service level of your contract until we find a workaround or a full resolution and provided that someone on your side is online and available to work with us.
+
+If you cannot facilitate round-the-clock support, do not worry - just let us know when you need to go offline and we will temporarily reduce the severity level of your case to 3, simply so we can properly allocate our resources to other cases while you are away. Once you are back online, navigate to your case in the Support Portal and increase its severity back to level 1. We also recommend phoning us, using one of the telephone numbers provided on the Contact Us page in the Support Portal, to let us know that you have a severity level 1 case open, your team is once again available to work with us on the case, and that you need the continuous-effort support to resume.
+
+**Severity level 2** cases are for issues where a core functionality is severely degraded - and again, we are most likely talking about production environments here. These cases are also treated as very urgent by our Support Team and get a high degree of attention until they are resolved, but they are handled within your business hours. For customers with Weekday support, you can expect an initial response within 8 business hours. For customers with 24/7 support, you can expect an initial response within 2 hours.
+
+**Severity level 3** is for any other technical problem for which you need support. These cases are handled within business hours and receive a normal level of attention until we find a workaround or resolution. For customers with Weekday support, you can expect an initial response within 12 business hours. For customers with 24/7 support, you can expect an initial response within 6 hours.
+
+Finally, anything that you need help with that does not relate to a technical issue in one of your Ubuntu environments should be designated a **severity level 4**. Common level 4 enquiries are, for example, requests to make account changes, questions about documentation, etc. Such cases are treated as non-urgent by the team and are addressed within 24 business hours or 12 hours for customers with Weekday or with 24/7 support respectively.
+
+One last note on this topic: business hours are defined as 8am to 6pm Monday to Friday, local to your headquarters, unless another location or time zone has been agreed.
+
+If you need any more information about what is covered under your support contract, please refer to the `Ubuntu Pro Service Description <https://ubuntu.com/legal/ubuntu-pro-description#ubuntu-pro-description>`_.
+
+Opening a case - best practices
+===============================
+
+Once you have confirmed that a resolution for your issue is not included in the KB you can click on the Contact Us button to open a case. You will come to a page where the telephone numbers and team email address are listed.
+
+For very urgent issues, you might prefer to phone in, so that you can speak to a member of the Support Team right away. In these instances, we nevertheless recommend opening a support ticket first, simply so that the Support Team can refer to it while you are on the phone. You can open a ticket using the ticket form and then call in immediately afterwards.
+
+For most issues, simply opening a ticket using the ticket form is sufficient and will enable you to add screenshots, logs and reports from the problem machine. Click to “Contact Support via a case” and then complete the ticket form.
+
+The ticket form is very straightforward, so all we will highlight here are the best practices for opening tickets:
+
+We ask you to provide us with as much information about the problem you are experiencing as you possibly can - this could be anything from what was happening when the problem first occurred, to any troubleshooting that you have already undertaken internally and the results of those efforts, to any specific error messages you are seeing, as well as of course telling us about the problem itself. If you have found any relevant Knowledge Base articles, you might want to link them in your case; likewise if you have found any potentially relevant bugs when searching online.
+
+Providing us with lots of detail from the outset sets us up to start progressing on your ticket quickly.
+
+Sosreports
+==========
+
+Canonical uses sosreports - state of system reports - which include system logs and configuration data from your Ubuntu systems, to diagnose and resolve problems.
+If you are reporting a problem with your Ubuntu machine, we recommend that you generate and send us a sosreport from that machine straight after you log a ticket so that we can start diagnosing the problem more quickly.
+These two articles explain how to ensure that the sosreport tool is installed and how to generate a sosreport, and how to send sosreports and other files to the Canonical Support Team:
+
+* `Installing the sosreport tool and generating a sosreport <https://support.canonical.com/ua/s/article/canonical-support-data-collection-sosreport>`_
+* `Sending a sosreport to Canonical <https://support.canonical.com/ua/s/article/sending-files-sts>`_
+
+FAQs
+====
+
+1. Do I need to register my machines before I can start opening tickets?
+
+We recommend that systems covered by an Ubuntu Pro subscription are attached, but this is not required. In such cases you need to ensure that you only raise support cases for machines covered by subscriptions.
+
+Need to add additional machines to your support contract? Contact your Account Manager or purchase more seats in the store at <ubuntu.com/pro/store>
+
+2. Is there a way to remove sensitive data from sosreports before sending them to the Canonical Support Team?
+
+Yes. We have a Knowledge Base article called `sosreport obfuscation <https://portal.support.canonical.com/ua/s/article/sosreport-4-0-sosreport-obfuscation>`_ that explains how to do this.
+
+3. What is the Ubuntu Pro newsletter and how do I subscribe?
+
+The Ubuntu Pro newsletter is put together by Canonical’s Support Team and sent out to customers monthly. It includes product and service updates, invitations to participate in exclusive betas, and reminders of upcoming ESM periods and end of lives for the Ubuntu OS and ecosystem. Follow the instructions in this Knowledge Base article to subscribe: `How to subscribe to the Ubuntu Pro newsletter <https://portal.support.canonical.com/s/article/Subscribe-to-or-Unsubscribe-from-the-Ubuntu-Advantage-Newsletter>`_.
+
+4. Is there a service description where I can read about my contract with Canonical in more detail?
+
+Yes - our service description is here: https://ubuntu.com/legal/ubuntu-pro-description#ubuntu-pro-description.
+
+If you have any questions which are not addressed in the service description, please contact your Account Manager or the Customer Success Team.
+
+If you cannot find the contact information for your Account Manager or Customer Success, check the Ubuntu Pro Welcome Email sent shortly after purchase, or navigate to any web-page under `ubuntu.com <https://ubuntu.com/>`_ and ask for help via the Livechat service.
