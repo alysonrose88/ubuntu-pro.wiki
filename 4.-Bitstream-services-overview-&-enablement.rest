@@ -1,0 +1,118 @@
+Ubuntu Pro Bitstream Services Overview
+======================================
+
+Wondering what bitstream services are included in your Ubuntu Pro subscription and how to get them up and running on your Ubuntu systems? This next section is for you.
+
+Every Ubuntu Pro subscription includes access to a set of tools and services that Canonical has designed to help you harden, secure and manage your Ubuntu environment.
+
+The first service is Expanded Security Maintenance Infra, or **ESM infra** on the command line. This service expands the scope of security coverage provided by Canonical for Ubuntu LTS releases for packages in the Ubuntu Main repository from 5 years to 10 years. This service is included with every Ubuntu Pro and Ubuntu Pro Infra Only subscription.
+
+The next service is **ESM apps**. This service expands the scope of security coverage provided by Canonical for Ubuntu LTS releases to include not just packages from the Ubuntu Main repository, but also packages from the Ubuntu Universe repository, and for its full ten year lifecycle - that’s around 25,000 additional packages that we will patch for every Ubuntu LTS release. This service is only included in full Ubuntu Pro subscriptions.
+
+Next up is the **Canonical Livepatch service**, a service that allows you to patch CVEs in the Ubuntu kernel without rebooting. Livepatch is excellent for production systems where uptime is critical or where unplanned downtime can cause serious headaches. Livepatch is available as a SaaS solution and as on-prem. This service is included in every tier of Ubuntu Pro.
+
+Then we have **Landscape**, our system management tool for Ubuntu. Landscape is largely used by our customers to manage package configurations, package updates and security updates on Ubuntu, but it has lots of other features besides. Landscape is available as a SaaS offering or self-hosted; both versions are included in every Ubuntu Pro and Ubuntu Pro Infra Only subscription. 
+
+Finally, on the compliance side we have **FIPS** crypto-modules, **DISA STIG** profiles and tooling you can use to apply them to Ubuntu systems, and a **CIS hardening tool**, which can be used to audit and harden Ubuntu systems automatically.
+
+
+Ubuntu Pro client
+=================
+
+Most of the Ubuntu Pro bitstream services - ESM Infra and Apps, Livepatch, FIPS, DISA STIG and the CIS hardening tool - are enabled using the Ubuntu Pro client.
+
+In a typical environment, the Ubuntu Pro client works as follows:
+
+1. Begin by installing the client on your Ubuntu system:
+
+.. code-block:: bash
+   
+   $ sudo apt update
+   $ sudo apt install ubuntu-advantage-tools
+
+As you do this, note that you will see the various packages needed to run the Ubuntu Pro bitstream services being installed. All of these services will, at this point, be disabled.
+
+2. Then navigate to the `Ubuntu Pro dashboard <http://ubuntu.com/pro/dashboard>`_ to retrieve your Ubuntu Pro token - you will have one token per subscription to a specific Ubuntu Pro product, e.g. if you have two subscriptions for Ubuntu Pro Desktop, you will have one token for both subscriptions. Select the subscription that relates to the machine you are enabling the Pro client on to see the token associated with that subscription.
+
+3. Attach the token to the Ubuntu Pro client:
+
+.. code-block:: bash
+
+   $ sudo pro attach YOUR_TOKEN
+
+You should see an output that confirms that you have successfully connected your Ubuntu machine to your Ubuntu Pro subscription and displays the available services under that subscription and their enablement status.
+
+4. To enable and disable services, use these commands:
+
+.. code-block:: bash
+
+   $ sudo pro enable SERVICE
+   $ sudo pro disable SERVICE
+
+Note that the ESM services and Livepatch are usually enabled automatically by default.
+
+5. To audit which services are running on a specific machine, run:
+
+.. code-block:: bash
+
+   $ sudo pro status
+
+Finally, many of our customers need to run the Ubuntu Pro services in environments with limited or no connectivity. If this is the case for you, the following resources from our Knowledge Base will help:
+
+a. `Ubuntu Pro client external access requirements <https://portal.support.canonical.com/ua/s/article/UA-Client-External-Access-Requirements>`_: this article outlines the specific ports and URLs needed for each Ubuntu Pro bitstream service
+b. `Get started with Ubuntu Pro in an airgapped environment <https://portal.support.canonical.com/ua/s/article/Get-Started-With-Ubuntu-Pro-in-an-Airgapped-Environment>`_: this article explains how to set up Ubuntu Pro in a fully airgapped/offline environment 
+c. For instructions on how to create local mirrors to make the Pro services to offline systems, search in the Knowledge Base for “SERVICE_NAME offline”
+
+
+Ubuntu Pro client: key commands
+===============================
+
++---------------------------------------+----------------------------------------------------+
+|             Command                   |                     Description                    |
++=======================================+====================================================+
+|        ``$ pro status``               |  Shows the current status of Pro services and      |
+|                                       |  enablement status                                 |
++---------------------------------------+----------------------------------------------------+
+|     ``$ pro enable SERVICE``          |  Enables a particular service                      |
+|                                       |                                                    |
++---------------------------------------+----------------------------------------------------+
+|    ``$ pro disable SERVICE``          |  Disables a particular service                     |
+|                                       |                                                    |
++---------------------------------------+----------------------------------------------------+
+| ``$ pro security-status --help``      |  Shows the help dialogue for the Pro client        |
+|                                       |                                                    |
++---------------------------------------+----------------------------------------------------+
+| ``$ sudo pro fix CVE-2018-8012``      |  Checks whether an Ubuntu instance is affected by  |
+|                                       |  a CVE                                             |
++---------------------------------------+----------------------------------------------------+
+| ``$ pro security-status --esm-infra`` | Shows the packages that will receive security      |
+|                                       | updates under the esm-infra service (useful for    |
+|                                       | older LTS releases)                                |
++---------------------------------------+----------------------------------------------------+
+| ``$ pro security-status --esm-apps``  |  Shows the packages that will receive security     |
+|                                       |  updates under the esm-apps service (useful for all|
+|                                       |  LTS releases)                                     |
++---------------------------------------+----------------------------------------------------+
+|      ``$ sudo pro refresh``           |  Updates the contract dates of your Ubuntu Pro     |
+|                                       |  token after a renewal                             |
++---------------------------------------+----------------------------------------------------+
+
+
+FAQs
+====
+
+1. How do I detach a machine from my subscription?
+
+If a machine in your environment no longer needs access to the Ubuntu Pro services - for example if it is a test machine - run <sudo pro detach> to remove it from your subscription. If you are going to kill the machine off, this step is optional - within 24 hours of going offline, the machine will no longer be counted as an “active machine”, even if you skip this step.
+
+Please note that the “active machine” count will show the total number of active machines within the last 24 hour period, so it will not reduce immediately after you detach your token from a machine. We do not, however, use this metric to control your consumption of the Ubuntu Pro services, it is merely informational, so please do not worry if your “active machine” count is higher than your license count for a few hours.
+
+2. I am an Ubuntu Pro customer who has licensed a virtual cluster to access unlimited guest support. How do I register the underlying hosts?
+
+Canonical operates a trust policy for customers who have licensed a virtualised cluster in order to access unlimited guest support. This means that you do not need to register the underlying hosts in order to access the Ubuntu Pro services. Simply register the Virtual Machines on which you want to run the Ubuntu Pro services - note that your token will be marked as relating to a “physical” license, but can be used on Virtual Machines in these instances.
+
+
+3. I am an Ubuntu Pro customer who has licensed a virtual cluster to access unlimited guest support. Why is this not properly reflected on the Ubuntu Pro dashboard?
+
+Currently the Ubuntu Pro dashboard does not reflect when a customer has purchased “physical” licenses for underlying hosts in a virtualised environment, and therefore has unlimited guest support on that environment. This means that your license count will simply reflect the number of underlying hosts for which you have purchased Ubuntu Pro coverage and that, as you begin attaching Virtual Machines to your subscription using your token, your “active machine” count will be higher than your license count. This is, however, expected behaviour, so please do not be alarmed. Canonical does not use the “active machine” count to control consumption of the Ubuntu Pro services, so your access to those services will not be affected.
+
