@@ -59,13 +59,13 @@ FAQs
 
 Most of the time, this happens because you have not created an Ubuntu One account. Note that Canonical does not provision Ubuntu One accounts or create usernames and passwords for new Ubuntu Pro users. Try navigating to Ubuntu One, input the email listed against your Ubuntu Pro account and choose “I do not have an Ubuntu One” account. Create a username and password of your choosing. After verifying your email, you should be able to access the Ubuntu Pro portals.
 
-If you have already created an Ubuntu One account and the reset emails are still not arriving, contact your Account Manager or the Customer Success Team - our contact details are provided on the Ubuntu Pro welcome email sent after purchase, or navigate to <ubuntu.com> and ask for our details using the Livechat service.
+If you have already created an Ubuntu One account and the reset emails are still not arriving, contact your Account Manager or the Customer Success Team - our contact details are provided on the Ubuntu Pro welcome email sent after purchase, or navigate to `ubuntu.com <ubuntu.com>`_ and ask for our details using the Livechat service.
 
 2. My colleague added me to one of the Ubuntu Pro portals, but I can’t access any of the other portals. What’s going on?
 
 User access is not integrated across the Ubuntu Pro portals. This means that you need to be added as a new user on every portal to which you require access. Any current administrator on a portal will be able to add new users as needed.
 
-Not sure who is an admin on your account? Contact your procurement team, your Account Manager at Canonical, or Customer Success. If you need help finding contact details, please navigate to any web-page under <ubuntu.com> and ask for help using our Livechat service.
+Not sure who is an admin on your account? Contact your procurement team, your Account Manager at Canonical, or Customer Success. If you need help finding contact details, please navigate to any web-page under `ubuntu.com <ubuntu.com>`_ and ask for help using our Livechat service.
 
 3. I tried adding a new user to my account in `Ubuntu One <http://login.ubuntu.com>`_ but they still can’t access any of the Ubuntu Pro portals. How do I fix it?
 
