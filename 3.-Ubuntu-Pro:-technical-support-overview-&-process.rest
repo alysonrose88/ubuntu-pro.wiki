@@ -114,7 +114,7 @@ The Ubuntu Pro newsletter is put together by Canonical’s Support Team and sent
 
 4. Is there a service description where I can read about my contract with Canonical in more detail?
 
-Yes - our service description is here: https://ubuntu.com/legal/ubuntu-pro-description#ubuntu-pro-description.
+Yes - `click here for our service description <https://ubuntu.com/legal/ubuntu-pro-description#ubuntu-pro-description>`_.
 
 If you have any questions which are not addressed in the service description, please contact your Account Manager or the Customer Success Team.
 
