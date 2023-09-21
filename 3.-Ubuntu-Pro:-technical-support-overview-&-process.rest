@@ -102,7 +102,7 @@ FAQs
 
 We recommend that systems covered by an Ubuntu Pro subscription are attached, but this is not required. In such cases you need to ensure that you only raise support cases for machines covered by subscriptions.
 
-Need to add additional machines to your support contract? Contact your Account Manager or purchase more seats in the store at <ubuntu.com/pro/store>
+Need to add additional machines to your support contract? Contact your Account Manager or purchase more seats in the store at `ubuntu.com/pro/store <ubuntu.com/pro/store>`_
 
 2. Is there a way to remove sensitive data from sosreports before sending them to the Canonical Support Team?
 
