@@ -1,0 +1,37 @@
+Landscape is Canonical’s system management tool for Ubuntu machines. Its most popular functionalities include package configuration management, automated package and security updates, and reporting on the security of Ubuntu environments, but it has lots of other functions, too.
+
+There are three versions of Landscape, two of which are included in every subscription to Ubuntu Pro: Landscape SaaS (hosted and maintained by Canonical) and `self-hosted Landscape <https://ubuntu.com/landscape/docs/self-hosted-landscape>`_. The primary difference between these two versions is that you can use self-hosted Landscape to setup and manage local repositories.
+
+The third version of Landscape is Managed Landscape, which is available with an extra charge; this version is ideal  for organisations looking for the convenience of Landscape SaaS, with integration into their Identity and Access Management (IAM) infrastructure with customised Single Sign On (SSO), localised repository mirrors, and private repositories.
+
+The content in this module covers Landscape SaaS and self-hosted Landscape.
+
+For these customers, Landscape accounts are not automatically provisioned for every new Ubuntu Pro subscription; instead, we send Landscape Invitation emails shortly after purchase, which include a link that lets you sign into your new Landscape SaaS account. You can learn more about this in `Ubuntu Pro: general account setup <https://github.com/alysonrose88/ubuntu-pro/wiki/2.-Ubuntu-Pro:-general-account-setup>`_ module.
+
+Regardless of which version of Landscape you plan to use - SaaS or self-hosted - you need to ensure that you can access your Landscape SaaS account. This is because the license.txt files needed for self-hosted Landscape are downloaded from your Landscape SaaS account when you first purchase, every time you add further seats to your subscription, and every time you renew. For information on how to do this, see this article from the Knowledge Base: `Applying Landscape on prem licenses: new and renewal <https://portal.support.canonical.com/ua/s/article/applying-landscape-license>`_
+
+Finally, the following resources will help you get started with Landscape:
+
+
+`Landscape documentation <https://ubuntu.com/landscape/docs>`_: our main set of documentation on Landscape SaaS and self-hosted
+`Knowledge Base - Landscape section <https://portal.support.canonical.com/ua/s/topic/0TOD00000006dHKOAY/landscape>`_: content published by Canonical Support, typically addressing FAQs and providing workarounds for bugs
+`Github - script repository for Landscape <https://github.com/canonical/landscape-scripts>`_: a collection of scripts to make Landscape more powerful
+
+Have additional questions? Get in touch with Canonical’s Customer Success Team - our contact details are on the welcome email you will have received shortly after purchase. If you can’t find them, navigate to any page on ubuntu.com and ask for our email address via the Livechat service.
+
+FAQs
+====
+
+1. I’m a new customer and I can’t log in to Landscape. Why isn’t it working?
+
+Canonical does not automatically provision Landscape accounts for new Ubuntu Pro customers. Instead, we send a Landscape invitation email to the `named technical contact on the account <https://github.com/alysonrose88/ubuntu-pro/wiki/2.-Ubuntu-Pro:-general-account-setup#ubuntu-one>`_ immediately after purchase with a link to activate the Landscape account. Only after activating the account will you be able to log in. If you cannot find that email or if the link has expired, please contact Customer Success for assistance - our contact details are on the welcome email you will have received shortly after purchase. If you can’t find them, navigate to any page on ubuntu.com and ask for our email address via the Livechat service.
+
+2. I renewed my Ubuntu Pro subscription late and my Landscape account is still showing as expired. What should I do?
+
+If your renewal has only just been processed, please allow 24 hours for your Landscape account to be reactivated. If your renewal has been fully processed and this error persists, please open a support ticket in the Support Portal or contact Customer Success - our contact details are on the welcome email you will have received shortly after purchase. If you can’t find them, navigate to any page on ubuntu.com and ask for our email address via the Livechat service.
+
+3. I am using self-hosted Landscape. Where do I find my licenses for my Landscape server?
+
+Your license.txt file is downloadable from your Landscape SaaS account. Ensure that you have access to that account following the steps `in this module <https://github.com/alysonrose88/ubuntu-pro/wiki/2.-Ubuntu-Pro:-general-account-setup>`_. Then sign in, click the link on the left hand side of the home page that reads “You are entitled to access the Landscape archive” and download your licenses. Note that you will need to repeat this process every time that you add new seats to your subscription and after every renewal.
+
+For more in depth information on how to do this, see this article from the Knowledge Base: `Applying Landscape on prem licenses: new and renewal <https://portal.support.canonical.com/ua/s/article/applying-landscape-license>`_.
