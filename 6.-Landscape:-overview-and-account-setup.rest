@@ -1,3 +1,6 @@
+Landscape Overview
+==================
+
 Landscape is Canonical’s system management tool for Ubuntu machines. Its most popular functionalities include package configuration management, automated package and security updates, and reporting on the security of Ubuntu environments, but it has lots of other functions, too.
 
 There are three versions of Landscape, two of which are included in every subscription to Ubuntu Pro: Landscape SaaS (hosted and maintained by Canonical) and `self-hosted Landscape <https://ubuntu.com/landscape/docs/self-hosted-landscape>`_. The primary difference between these two versions is that you can use self-hosted Landscape to setup and manage local repositories.
