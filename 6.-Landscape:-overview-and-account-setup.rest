@@ -37,4 +37,4 @@ If your renewal has only just been processed, please allow 24 hours for your Lan
 
 Your license.txt file is downloadable from your Landscape SaaS account. Ensure that you have access to that account following the steps `in this module <https://github.com/alysonrose88/ubuntu-pro/wiki/2.-Ubuntu-Pro:-general-account-setup>`_. Then sign in, click the link on the left hand side of the home page that reads “You are entitled to access the Landscape archive” and download your licenses. Note that you will need to repeat this process every time that you add new seats to your subscription and after every renewal.
 
-For more in depth information on how to do this, see this article from the Knowledge Base: `Applying Landscape on prem licenses: new and renewal <https://portal.support.canonical.com/ua/s/article/applying-landscape-license>`_.
+For more in depth information on how to access and apply your license.txt file, see this article from the Knowledge Base: `Applying Landscape on prem licenses: new and renewal <https://portal.support.canonical.com/ua/s/article/applying-landscape-license>`_.
