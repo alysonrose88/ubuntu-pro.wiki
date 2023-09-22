@@ -27,11 +27,11 @@ FAQs
 
 1. I’m a new customer and I can’t log in to Landscape. Why isn’t it working?
 
-Canonical does not automatically provision Landscape accounts for new Ubuntu Pro customers. Instead, we send a Landscape invitation email to the `named technical contact on the account <https://github.com/alysonrose88/ubuntu-pro/wiki/2.-Ubuntu-Pro:-general-account-setup#ubuntu-one>`_ immediately after purchase with a link to activate the Landscape account. Only after activating the account will you be able to log in. If you cannot find that email or if the link has expired, please contact Customer Success for assistance - our contact details are on the welcome email you will have received shortly after purchase. If you can’t find them, navigate to any page on ubuntu.com and ask for our email address via the Livechat service.
+Canonical does not automatically provision Landscape accounts for new Ubuntu Pro customers. Instead, we send a Landscape invitation email to the `named technical contact on the account <https://github.com/alysonrose88/ubuntu-pro/wiki/2.-Ubuntu-Pro:-general-account-setup#ubuntu-one>`_ immediately after purchase with a link to activate the Landscape account. Only after activating the account will you be able to log in. If you cannot find that email or if the link has expired, please contact Customer Success for assistance - our contact details are on the welcome email you will have received shortly after purchase. If you can’t find that email, navigate to any page on ubuntu.com and ask for our email address via the Livechat service.
 
 2. I renewed my Ubuntu Pro subscription late and my Landscape account is still showing as expired. What should I do?
 
-If your renewal has only just been processed, please allow 24 hours for your Landscape account to be reactivated. If your renewal has been fully processed and this error persists, please open a support ticket in the Support Portal or contact Customer Success - our contact details are on the welcome email you will have received shortly after purchase. If you can’t find them, navigate to any page on ubuntu.com and ask for our email address via the Livechat service.
+If your renewal has only just been processed, please allow 24 hours for your Landscape account to be reactivated. If your renewal has been fully processed and this error persists, please open a support ticket in the Support Portal or contact Customer Success - our contact details are on the welcome email you will have received shortly after purchase. If you can’t find that email, navigate to any page on ubuntu.com and ask for our email address via the Livechat service.
 
 3. I am using self-hosted Landscape. Where do I find my licenses for my Landscape server?
 
