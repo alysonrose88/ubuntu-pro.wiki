@@ -1,0 +1,51 @@
+Expanded Security Maintenance Infra + Apps
+==========================================
+
+As discussed previously, there are two `Expanded Security Maintenance services <https://ubuntu.com/security/esm>`_ offered by Canonical: ESM infra, which expands the scope of security maintenance for Ubuntu LTS releases for packages in the Ubuntu Main repository from 5 years to 10 years; and ESM apps, which expands the scope of security maintenance to include packages in the Ubuntu Universe repository for the full 10 years of an Ubuntu LTS release’s lifecycle.
+
+If you are not sure whether you would benefit from ESM apps, run the following command on one of your Ubuntu systems:
+
+
+.. code-block:: bash
+
+  $ pro security-status --esm-apps
+
+This will show how many packages from the Ubuntu Universe repository are running on that Ubuntu machine, as well as how many security patches are already available for those packages under the ESM apps service – these packages would only be patched with the ESM apps service enabled.
+
+This table shows the current expected support dates for Ubuntu LTS releases since 14.04 LTS:
+
++------------------------+-------------------------------+--------------------------+
+|      **Release**       |        **Patched Until**      |     **Repositories**     |
++------------------------+-------------------------------+--------------------------+
+|       14.04 LTS        |           April 2024          |           Main           |
++------------------------+-------------------------------+--------------------------+
+|       16.04 LTS        |           April 2026          |      Main & Universe     |
++------------------------+-------------------------------+--------------------------+
+|       18.04 LTS        |            May 2028           |      Main & Universe     |
++------------------------+-------------------------------+--------------------------+
+|       20.04 LTS        |           April 2030          |      Main & Universe     |
++------------------------+-------------------------------+--------------------------+
+|       22.04 LTS        |           April 2032          |      Main & Universe     |
++------------------------+-------------------------------+--------------------------+
+
+
+Livepatch
+=========
+
+The `Ubuntu Livepatch service <https://ubuntu.com/security/livepatch>`_ is designed to help you remain secure while avoiding unscheduled reboots. It does this by providing patches for High and Critical CVEs in the Ubuntu Kernel, which are applied while the system is running.
+
+Ubuntu’s Linux kernel is updated frequently to address security vulnerabilities. You can download and install these security updates in the normal way with Landscape, apt or unattended-upgrades. Installing the new Linux kernel is not enough to keep your system secure, however, as until you reboot you will still be running the vulnerable version of the Linux kernel. The Ubuntu Livepatch service bridges this gap. 
+
+Livepatches are assembled from the source code in the security update repositories; live patches are available for both General Availability (GA) and Hardware Enablement (HWE) kernels, and are provided for up to 10 years, covering the entire standard support and expanded security maintenance window.
+
+Ubuntu Livepatch addresses vulnerabilities in the running Linux kernel, in memory. Livepatch does not write these patches to disk, which means the package has to be updated separately for the security patch to survive a reboot. The expectation is that you will use the normal update tools to install all available updates to the Linux kernel, including lower severity vulnerabilities or vulnerabilities that cannot be Livepatched, so that when you reboot into that newer kernel there are no patched vulnerabilities that need Livepatching. To check whether a Livepatch has been applied to a specific CVE, run:
+
+.. code-block:: bash
+
+   $ canonical-livepatch status --verbose
+
+If you need to run Livepatch in an environment with limited or no connectivity, or if you need to control when and where new Livepatch updates are applied, we recommend hosting Livepatch on prem.
+
+Further documentation for both versions of Livepatch can be found here: `https://ubuntu.com/security/livepatch/docs <https://ubuntu.com/security/livepatch/docs>`_
+
+
