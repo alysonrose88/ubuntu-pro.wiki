@@ -1,19 +1,29 @@
 Ubuntu Pro Bitstream Services Overview
 ======================================
 
-Wondering what bitstream services are included in your Ubuntu Pro subscription and how to get them up and running on your Ubuntu systems? This next section is for you.
++-------------------------------------------------------------------------------------------------------------------+------------------------------+---------------------------+--------------------------+
+|                                                                                                                   | SELF-SERVICE
+(SOFTWARE ONLY) | WITH INFRA SUPPORT
+(24/7) | WITH FULL SUPPORT
+(24/7) |
++===================================================================================================================+==============================+===========================+==========================+
+|                       Security patching for Ubuntu Main repository for 10 years (esm-infra)                       |             yes              |            yes            |           yes            |
++-------------------------------------------------------------------------------------------------------------------+------------------------------+---------------------------+--------------------------+
+|       Security patching for Ubuntu Universe repository for 10 years (esm-infra) (Ubuntu 16.04 LTS onwards)        |             yes              |            yes            |           yes            |
++-------------------------------------------------------------------------------------------------------------------+------------------------------+---------------------------+--------------------------+
+|                                   Kernel Livepatch to avoid unscheduled reboots                                   |             yes              |            yes            |           yes            |
++-------------------------------------------------------------------------------------------------------------------+------------------------------+---------------------------+--------------------------+
+|                                    Real-time kernel
+(Ubuntu 22.04 LTS onwards)                                    |             yes              |            yes            |           yes            |
++-------------------------------------------------------------------------------------------------------------------+------------------------------+---------------------------+--------------------------+
+|                        
+NIST-certified FIPS crypto-modules
+(pending for Ubuntu 22.04 LTS)                         |             yes              |            yes            |           yes            |
++-------------------------------------------------------------------------------------------------------------------+------------------------------+---------------------------+--------------------------+
+| USG hardening with CIS and DISA-STIG profiles
+(DISA-STIG tooling & automation for Ubuntu 20.04 LTS and 22.04 LTS) |             yes              |            yes            |           yes            |
++-------------------------------------------------------------------------------------------------------------------+------------------------------+---------------------------+--------------------------+
 
-Every Ubuntu Pro subscription includes access to a set of tools and services that Canonical has designed to help you harden, secure and manage your Ubuntu environment.
-
-The first service is Expanded Security Maintenance Infra, or **ESM infra** on the command line. This service expands the scope of security coverage provided by Canonical for Ubuntu LTS releases for packages in the Ubuntu Main repository from 5 years to 10 years. This service is included with every Ubuntu Pro and Ubuntu Pro Infra Only subscription.
-
-The next service is **ESM apps**. This service expands the scope of security coverage provided by Canonical for Ubuntu LTS releases to include not just packages from the Ubuntu Main repository, but also packages from the Ubuntu Universe repository, and for its full ten year lifecycle - that’s around 25,000 additional packages that we will patch for every Ubuntu LTS release. This service is only included in full Ubuntu Pro subscriptions.
-
-Next up is the **Canonical Livepatch service**, a service that allows you to patch CVEs in the Ubuntu kernel without rebooting. Livepatch is excellent for production systems where uptime is critical or where unplanned downtime can cause serious headaches. Livepatch is available as a SaaS solution and as on-prem. This service is included in every tier of Ubuntu Pro.
-
-Then we have **Landscape**, our system management tool for Ubuntu. Landscape is largely used by our customers to manage package configurations, package updates and security updates on Ubuntu, but it has lots of other features besides. Landscape is available as a SaaS offering or self-hosted; both versions are included in every Ubuntu Pro and Ubuntu Pro Infra Only subscription. 
-
-Finally, on the compliance side we have **FIPS** crypto-modules, **DISA STIG** profiles and tooling you can use to apply them to Ubuntu systems, and a **CIS hardening tool**, which can be used to audit and harden Ubuntu systems automatically.
 
 
 Ubuntu Pro client
