@@ -53,16 +53,17 @@ For customers with full Ubuntu Pro Support: support for packages in the Ubuntu M
 Severity Levels and Response Times
 ==================================
 
-+-------------------------------------------------------------------------------------------------------------------------------+-----------------------------------+--------------------------------------+--------------+
-| Severity Level                                                                                                                |                                   | Initial Response Times               |              |
-+===============================================================================================================================+===================================+======================================+==============+
-|                                                                                                                               | Ubuntu Pro /Ubuntu Pro Infra Only | Weekday Support                      | 24/7 Support |
-|  1 - Core functionality critical impact / service down                                                                        |  -                                |  4 hours excl. weekends and holidays |  1 hour      |
-| 2 - Core functionality severely degraded                                                                                      | -                                 | 8 business hours                     | 2 hours      |
-| 3 - Standard support request                                                                                                  | -                                 | 12 business hours                    | 6 hours      |
-| 4 - Non-urgent request                                                                                                        | -                                 | 24 business hours                    | 12 hours     |
-| Business hours are defined as 8am to 6pm Monday to Friday, local to the customer HQ, unless another location has been agreed. |                                   |                                      |              |
-+-------------------------------------------------------------------------------------------------------------------------------+-----------------------------------+--------------------------------------+--------------+
++-------------------------------------------------------+--------------+-------------------------------------+----------+
+|                    Severity Level                     | Self-service |               Weekday               |   24.7   |
++=======================================================+==============+=====================================+==========+
+| 1 - Core functionality critical impact / service down |      -       | 4 hours excl. weekends and holidays |  1 hour  |
++-------------------------------------------------------+--------------+-------------------------------------+----------+
+|       2 - Core functionality severely degraded        |      -       |          8 business hours           | 2 hours  |
++-------------------------------------------------------+--------------+-------------------------------------+----------+
+|             3 - Standard support request              |      -       |          12 business hours          | 6 hours  |
++-------------------------------------------------------+--------------+-------------------------------------+----------+
+|                4 - Non-urgent request                 |      -       |          24 business hours          | 12 hours |
++-------------------------------------------------------+--------------+-------------------------------------+----------+
 
 
 
