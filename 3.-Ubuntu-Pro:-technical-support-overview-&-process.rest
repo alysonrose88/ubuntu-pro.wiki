@@ -48,27 +48,18 @@ For customers with full Ubuntu Pro Support: support for packages in the Ubuntu M
 Severity Levels and Response Times
 ==================================
 
-Finally, what are the severity levels and how do they relate to the response times you can expect from the Canonical Support Team?
++-------------------------------------------------------------------------------------------------------------------------------+-----------------------------------+--------------------------------------+--------------+
+| Severity Level                                                                                                                |                                   | Initial Response Times               |              |
++===============================================================================================================================+===================================+======================================+==============+
+|                                                                                                                               | Ubuntu Pro /Ubuntu Pro Infra Only | Weekday Support                      | 24/7 Support |
+|  1 - Core functionality critical impact / service down                                                                        |  -                                |  4 hours excl. weekends and holidays |  1 hour      |
+| 2 - Core functionality severely degraded                                                                                      | -                                 | 8 business hours                     | 2 hours      |
+| 3 - Standard support request                                                                                                  | -                                 | 12 business hours                    | 6 hours      |
+| 4 - Non-urgent request                                                                                                        | -                                 | 24 business hours                    | 12 hours     |
+| Business hours are defined as 8am to 6pm Monday to Friday, local to the customer HQ, unless another location has been agreed. |                                   |                                      |              |
++-------------------------------------------------------------------------------------------------------------------------------+-----------------------------------+--------------------------------------+--------------+
 
-There are four severity levels, with level 4 being the least urgent and level 1 being the most urgent. The severity levels are used by our Support Team both to understand the impact an issue is having on you, the customer, as well as to properly allocate resources to the most critical issues.
 
-The criteria for each severity level are as follows:
-
-**Severity level 1** cases are, as mentioned, the most urgent case that you can open with the Canonical Support Team. This level is reserved for issues where a core functionality of a critical service is down - i.e. something along the lines of a system failure in a production environment. For customers with Weekday support, you can expect an initial response within 4 hours excluding holidays and weekends. For customers with 24/7 support, you can expect an initial response within 1 hour.
-
-For all customers, level 1 cases will be worked on continuously by our Support Team according to the service level of your contract until we find a workaround or a full resolution and provided that someone on your side is online and available to work with us.
-
-If you cannot facilitate round-the-clock support, do not worry - just let us know when you need to go offline and we will temporarily reduce the severity level of your case to 3, simply so we can properly allocate our resources to other cases while you are away. Once you are back online, navigate to your case in the Support Portal and increase its severity back to level 1. We also recommend phoning us, using one of the telephone numbers provided on the Contact Us page in the Support Portal, to let us know that you have a severity level 1 case open, your team is once again available to work with us on the case, and that you need the continuous-effort support to resume.
-
-**Severity level 2** cases are for issues where a core functionality is severely degraded - and again, we are most likely talking about production environments here. These cases are also treated as very urgent by our Support Team and get a high degree of attention until they are resolved, but they are handled within your business hours. For customers with Weekday support, you can expect an initial response within 8 business hours. For customers with 24/7 support, you can expect an initial response within 2 hours.
-
-**Severity level 3** is for any other technical problem for which you need support. These cases are handled within business hours and receive a normal level of attention until we find a workaround or resolution. For customers with Weekday support, you can expect an initial response within 12 business hours. For customers with 24/7 support, you can expect an initial response within 6 hours.
-
-Finally, anything that you need help with that does not relate to a technical issue in one of your Ubuntu environments should be designated a **severity level 4**. Common level 4 enquiries are, for example, requests to make account changes, questions about documentation, etc. Such cases are treated as non-urgent by the team and are addressed within 24 business hours or 12 hours for customers with Weekday or with 24/7 support respectively.
-
-One last note on this topic: business hours are defined as 8am to 6pm Monday to Friday, local to your headquarters, unless another location or time zone has been agreed.
-
-If you need any more information about what is covered under your support contract, please refer to the `Ubuntu Pro Service Description <https://ubuntu.com/legal/ubuntu-pro-description#ubuntu-pro-description>`_.
 
 Opening a case - best practices
 ===============================
