@@ -1,15 +1,20 @@
 Inclusions
 ==========
 
-Depending on your requirements, your Ubuntu Pro subscription is available in two different tiers, and each tier has three different support levels.
++-----------------------------------------------------------+-----------------------------------+------------------------------------+--+--+--+--+--+--+--+
+|                                                           |                                   |                                    |  |  |  |  |  |  |  |
++===========================================================+===================================+====================================+==+==+==+==+==+==+==+
+|                                                           |                                   |                                    |  |  |  |  |  |  |  |
+|                                                           |                                   |                                    |  |  |  |  |  |  |  |
+| Ubuntu Pro Support Overview                               |                                   |                                    |  |  |  |  |  |  |  |
+| Service                                                   | Infra Only Support Weekday & 24/7 | Infra & App Support Weekday & 24/7 |  |  |  |  |  |  |  |
+| Ubuntu Main packages  (approx 2500 per LTS release)       | Y                                 | Y                                  |  |  |  |  |  |  |  |
+| Ubuntu Universe packages (approx 25,000 per LTS release)  | N                                 | Y                                  |  |  |  |  |  |  |  |
+| Ceph/Swift raw storage                                    | Up to 192tb per server            | Up to 192tb per server             |  |  |  |  |  |  |  |
+| Knowledge Base access                                     | Y                                 | Y                                  |  |  |  |  |  |  |  |
+|                                                           |                                   |                                    |  |  |  |  |  |  |  |
++-----------------------------------------------------------+-----------------------------------+------------------------------------+--+--+--+--+--+--+--+
 
-We first have Ubuntu Pro (Infra Only) subscriptions - this tier includes support for packages in the Ubuntu Main repository, which is around 2.500 packages per Ubuntu LTS release. Ubuntu Pro (Infra Only) also includes support for Kubernetes, OpenStack, Ceph, MAAS, LXD.
-
-Next, we have full Pro, known simply as Ubuntu Pro. If you have phone and ticket support in a full Ubuntu Pro subscription, this tier includes support for packages both in the Ubuntu Main and in the Ubuntu Universe repositories - that’s around 25,000 packages per Ubuntu LTS release.
-
-Both tiers of Ubuntu Pro - either Infra Only or full Pro - also include support for up to 192TB of Ceph or Swift raw storage per covered machine, and they include access to the Canonical Knowledge Base.
-
-Finally, both tiers of Ubuntu Pro are available with three different levels of support: self-service (i.e. no support), Weekday support or 24/7 support. This module is for customers with either Wekkday or 24/7 support.
 
 Support Case Lifecycle
 ======================
