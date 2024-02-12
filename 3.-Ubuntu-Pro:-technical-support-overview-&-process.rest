@@ -18,25 +18,29 @@ Inclusions
 Support Case Lifecycle
 ======================
 
-Whatever tier of Ubuntu Pro you have - Weekday or 24/7 - the support case lifecycle looks like this:
-
-First of all, you of course experience a problem on an Ubuntu system which is covered under your support contract. Depending on exactly what the issue is, you may do some troubleshooting on your own.
-
-Once you have confirmed that you need assistance from Canonical, you sign in to the `Support Portal <portal.support.canonical.com>`_ and search the Knowledge Base - it may be that you have run into an issue which has affected several customers in the past, in which case the Support Team might have already published an article explaining the cause and providing a workaround or solution.
-
-If you cannot find a solution in the Knowledge Base, click on the Contact Us button and fill out the ticket form to open a support case. More on this later.
-
-Your case will then be triaged and actioned with the severity level appropriately set - this means that we may reduce or increase the severity level of your ticket according to the severity level definitions - more on this later.
-
-Next, your case is assigned to a Technical Support Engineer, for most customers, or possibly to a Technical Account Manager or a Dedicated Support Engineer if you have purchased this support add-on.
-
-Whoever is handling your case, that engineer will work with you to diagnose and resolve the problem. During this process we work with logs and reports from your Ubuntu systems, we try to reproduce issues in our lab environments, and we may have a screenshare session with you to see what is happening on your systems in real time.
-
-Sometimes, the engineer working on your case may need to involve another team at Canonical - this is known as an escalation. You will be informed if this happens.
-
-Once we believe we have solved your case, we will ask your permission to close it. After you provide your permission, we will then close your case, or we will close it after 2 weeks of no response.
-
-Finally, the closing of a case triggers a satisfaction survey to be automatically sent to the person on your side who opened the case. Responses to these surveys are reviewed by the Customer Success Team and Support Management Team and we regularly undertake process, product, or documentation improvements in response, so if you have something to share, it is definitely worthwhile!
+flowchart TD
+   A(Customer experiences an issue
+   on a covered machine & troubleshoots)-->B(Customer searches Knowledge
+   Base for resolution)
+ B --> C(Case opened by customer via
+ phone or Support Portal)
+ B --> D{Problem solved?}
+ C --> F(Support Case is triaged and
+ actioned with severity level set
+ appropriately)
+ F --> G(Case is assigned to TSE,TAM
+or DSE)
+G --> H{Problem solved?}
+H -->|Yes| I(Case set to
+“Closed - resolved”
+after customer agreement)
+I--> J[Customer  satisfaction survey is
+sent]
+H-->|No| K(Case escalated to Sustaining
+Engineering Group)
+K-->L{Problem solved?}
+L-->|Yes| I
+L-->|No| K
 
 Support scope
 =============
